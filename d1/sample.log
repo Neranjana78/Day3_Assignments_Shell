@@ -1,0 +1,5 @@
+2025-12-15 10:00 INFO Application started
+2025-12-15 10:05 ERROR Failed to connect to database
+2025-12-15 10:10 WARN Low memory
+2025-12-15 10:15 ERROR Unable to read configuration file
+2025-12-15 10:20 INFO Process completed
